@@ -1,0 +1,297 @@
+@charset "utf-8";
+/* CSS Document */
+.container{
+	    display: flex;
+    justify-content: center;
+	margin-left: -10px;
+}
+.back{
+	background: black;
+	width: 640px;
+	height: 1127px;
+	float: left;
+	position: static;
+	margin-top:-826px;
+}
+.back1{
+	background:#181823;
+	width: 1210px;
+	height: 1127px;
+	float: left;
+	position: static;
+  left: 640px;
+	margin-top:-826px;
+}
+.works {
+  position: absolute;
+  left: 750px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.p1{
+	background: #757575;
+	width: 5px;
+height: 160px;
+	position: absolute;
+  left: 1050px;
+  top: 30px;
+	
+}
+.p2{
+	background: #757575;
+	width: 5px;
+height: 160px;
+	position: absolute;
+  left: 1035px;
+  top: 30px;
+	
+}
+.p3{
+	background: #757575;
+	width: 5px;
+height: 160px;
+	position: absolute;
+  left: 1020px;
+  top: 30px;
+	
+}
+.s1{
+	  position: absolute;
+  left: 1090px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s2{
+	  position: absolute;
+  left: 1170px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s3{
+	  position: absolute;
+  left: 1250px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s4{
+	  position: absolute;
+  left: 1330px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s5{
+	  position: absolute;
+  left: 1410px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s6{
+	  position: absolute;
+  left: 1490px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s7{
+	  position: absolute;
+  left: 1570px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.s8{
+	  position: absolute;
+  left: 1650px;
+  top: 70px;
+color: #FFF;
+font-family: Krub;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+	text-decoration: none;
+}
+.p11{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1140px;
+  top: 63px;
+}
+.p12{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1220px;
+  top: 63px;
+}
+.p13{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1300px;
+  top: 63px;
+}
+.p14{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1380px;
+  top: 63px;
+}
+.p15{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1460px;
+  top: 63px;
+}
+.p16{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1540px;
+  top: 63px;
+}
+.p17{
+width: 2px;
+height: 86px;
+	background: #000;
+	position: absolute;
+  left: 1620px;
+  top: 63px;
+}
+.back2{
+	background-color: #000000;
+	width: 1850px;
+	height: 800px;
+	position: absolute;
+	top:1127px;
+}
+.t1{
+	  position: absolute;
+  left: 575px;
+  top: 1194px;
+color: #FFF3E4;
+font-family: Krub;
+font-size: 80px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.t2{
+		  position: absolute;
+  left: 400px;
+  top: 1350px;
+color: #FFF3E4;
+font-family: Krub;
+font-size: 50px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.t3{
+			  position: absolute;
+  left: 400px;
+  top: 1420px;
+color: #FFF3E4;
+font-family: Krub;
+font-size: 50px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.t4{
+	  position: absolute;
+  left: 400px;
+  top: 1490px;
+color: #FFF3E4;
+font-family: Krub;
+font-size: 50px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.teleg{
+	position:absolute;
+	left: 185px;
+	top: 1760px;
+}
+.t19 {
+	color: #FFF;
+	font-family: Jomolhari;
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	position: absolute;
+	left: 350px;
+	top: 1800px;
+}
+.vk {
+	position: absolute;
+	left: 600px;
+	top: 1760px;
+}
+.t20 {
+	color: #FFF;
+	font-family: Jomolhari;
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	position: absolute;
+	left: 765px;
+	top: 1800px;
+}
